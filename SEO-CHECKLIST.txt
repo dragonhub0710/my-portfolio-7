@@ -1,0 +1,12 @@
+After you upload this folder to your own domain:
+
+1. In index.html, search for "assets/og.png" (3 places) and change each to the full address,
+   for example https://YOURDOMAIN.com/assets/og.png. Social sites need the full address.
+2. Add this line inside <head> in index.html:
+   <link rel="canonical" href="https://YOURDOMAIN.com/">
+3. In robots.txt and sitemap.xml, replace YOURDOMAIN.com with your real domain.
+4. Use https and a short name, ideally coreyhall.com or similar. Your name in the domain helps most.
+5. Add the site in Google Search Console, submit sitemap.xml, then click "Request indexing".
+6. Link to the site from LinkedIn (Contact info and Featured), GitHub (profile website field and README)
+   and your Google resume document. These links are the strongest signal for name searches.
+7. Use exactly "Corey Hall" and "Senior AI Full Stack Engineer" the same way on all profiles.
